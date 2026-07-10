@@ -1,0 +1,62 @@
+# Love-h <!DOCTYPE html>
+<html>
+<head>
+<title>Mintu ❤️ Harshita</title>
+<style>
+body{
+margin:0;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+background:linear-gradient(45deg,#ff4d6d,#ff85a2,#ffc2d1);
+overflow:hidden;
+font-family:Arial,sans-serif;
+}
+h1{
+color:white;
+font-size:50px;
+text-align:center;
+animation:zoom 2s infinite alternate;
+text-shadow:0 0 20px #fff;
+}
+@keyframes zoom{
+from{transform:scale(1);}
+to{transform:scale(1.1);}
+}
+.heart{
+position:absolute;
+color:red;
+font-size:24px;
+animation:fall 6s linear infinite;
+}
+@keyframes fall{
+0%{transform:translateY(-100vh);}
+100%{transform:translateY(100vh);}
+}
+</style>
+</head>
+<body>
+
+<h1>
+Mintu ❤️ Harshita<br><br>
+My heart for you will never break.<br>
+My smile for you will never fade.<br>
+My love for you will never end.<br>
+I Love You ❤️
+</h1>
+
+<script>
+for(let i=0;i<40;i++){
+let h=document.createElement("div");
+h.innerHTML="❤️";
+h.className="heart";
+h.style.left=Math.random()*100+"%";
+h.style.animationDuration=(3+Math.random()*5)+"s";
+h.style.fontSize=(20+Math.random()*30)+"px";
+document.body.appendChild(h);
+}
+</script>
+
+</body>
+</html>
